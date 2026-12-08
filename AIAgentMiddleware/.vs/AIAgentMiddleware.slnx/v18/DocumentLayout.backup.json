@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|d:\\project\\sems\\digi\\ai\\aiagentmiddleware\\aiagentmiddleware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|solutionrelative:aiagentmiddleware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|d:\\project\\sems\\digi\\ai\\aiagentmiddleware\\aiagentmiddleware\\middlewarecomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|solutionrelative:aiagentmiddleware\\middlewarecomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|d:\\project\\sems\\digi\\ai\\aiagentmiddleware\\aiagentmiddleware\\persontools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|solutionrelative:aiagentmiddleware\\persontools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|d:\\project\\sems\\digi\\ai\\aiagentmiddleware\\aiagentmiddleware\\personinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|solutionrelative:aiagentmiddleware\\personinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|d:\\project\\sems\\digi\\ai\\aiagentmiddleware\\aiagentmiddleware\\output.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9F5CB20-F619-4901-A748-BA5FEB7AAA7A}|AIAgentMiddleware\\AIAgentMiddleware.csproj|solutionrelative:aiagentmiddleware\\output.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Output.cs",
+              "DocumentMoniker": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\Output.cs",
+              "RelativeDocumentMoniker": "AIAgentMiddleware\\Output.cs",
+              "ToolTip": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\Output.cs",
+              "RelativeToolTip": "AIAgentMiddleware\\Output.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:42:52.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonTools.cs",
+              "DocumentMoniker": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\PersonTools.cs",
+              "RelativeDocumentMoniker": "AIAgentMiddleware\\PersonTools.cs",
+              "ToolTip": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\PersonTools.cs",
+              "RelativeToolTip": "AIAgentMiddleware\\PersonTools.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:09:56.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonInfo.cs",
+              "DocumentMoniker": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\PersonInfo.cs",
+              "RelativeDocumentMoniker": "AIAgentMiddleware\\PersonInfo.cs",
+              "ToolTip": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\PersonInfo.cs",
+              "RelativeToolTip": "AIAgentMiddleware\\PersonInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:09:06.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiddlewareComp.cs",
+              "DocumentMoniker": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\MiddlewareComp.cs",
+              "RelativeDocumentMoniker": "AIAgentMiddleware\\MiddlewareComp.cs",
+              "ToolTip": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\MiddlewareComp.cs",
+              "RelativeToolTip": "AIAgentMiddleware\\MiddlewareComp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:24:13.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\Program.cs",
+              "RelativeDocumentMoniker": "AIAgentMiddleware\\Program.cs",
+              "ToolTip": "D:\\Project\\SEMS\\Digi\\AI\\AIAgentMiddleware\\AIAgentMiddleware\\Program.cs",
+              "RelativeToolTip": "AIAgentMiddleware\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T12:19:46.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
